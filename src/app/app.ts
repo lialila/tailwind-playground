@@ -5,7 +5,6 @@ import { TabsModule } from 'primeng/tabs';
 import { SelectModule } from 'primeng/select';
 import { FormsModule } from '@angular/forms';
 
-
 interface City {
   name: string;
   code: string;
